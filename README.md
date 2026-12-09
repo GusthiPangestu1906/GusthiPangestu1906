@@ -28,11 +28,6 @@
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GusthiPangestu1906&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GusthiPangestu1906&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=GusthiPangestu1906&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
