@@ -1,46 +1,27 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Gusthi+Pangestu+%F0%9F%91%8B;Informatics+Student+at+PENS;DevOps+%7C+Networking+%7C+Secure+Web+Apps" alt="Typing SVG" />
-</div>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=gusthipangestu1906"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=gusthipangestu1906&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-device?username=gusthipangestu1906&mode=dark&v=2026-11-11" width="100%" alt="Gusthi Pangestu's code pet" />
+</picture></a>
 
-<p align="center">
-  Informatics student at <b>PENS</b> interested in computer networking, DevOps, and building secure web applications for real-world workflows.
-</p>
+<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/gusthi-pangestu-394bb42a7/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/GusthiPangestu1906">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=gusthipangestu1906&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=gusthipangestu1906&mode=dark&v=2026-11-11" width="100%" alt="About Gusthi Pangestu: Informatics Student @ PENS | Crafting secure &amp;amp; scalable web applications | Exploring Web Dev &amp;amp; DevSecOps" />
+</picture>
 
----
+<a href="https://github.com/GusthiPangestu1906/ukm-report-app"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=gusthipangestu1906&i=0&r=ukm-report-app&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=gusthipangestu1906&i=0&r=ukm-report-app&mode=dark&v=2026-11-11" width="49%" alt="ukm-report-app: " /></picture></a>
 
-## Tech Stack
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=gusthipangestu1906&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-stack?username=gusthipangestu1906&mode=dark&v=2026-11-11" width="100%" alt="Languages: Jupyter Notebook, Dart, HTML, JavaScript, Python, PHP" />
+</picture>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,dart,flutter,docker,kubernetes,postgres,linux,git,github" alt="Tech Stack" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=gusthipangestu1906&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-log?username=gusthipangestu1906&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
----
+<a href="https://github.com/gusthipangestu1906">GitHub</a> · <a href="https://warehaus.web.app/">Website</a>
 
-## GitHub Activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=GusthiPangestu1906&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=GusthiPangestu1906&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity" />
-</p>
-
----
-
-## Selected Projects
-
-- **[UKM Report App](https://github.com/GusthiPangestu1906/ukm-report-app)** — A reporting app for student organizations, with role-based access, photo uploads, and Google Sheets/Drive integration. ([Live demo](https://ukm-report.web.app/))
-- **[WareHaus Web](https://github.com/pens-pbl/warehaus-web)** — Team project: an admin frontend for multi-branch warehouse operations, covering inventory, inbound, and outbound workflows. Contributed through two merged pull requests. ([Live demo](https://warehaus.web.app/))
-- **[DevOps](https://github.com/GusthiPangestu1906/DevOps)** — Infrastructure and CI/CD guides covering Vagrant, Kubernetes, LocalStack, Gitea/Drone CI, and container registries.
-- **[Clean Code & OOP Java](https://github.com/GusthiPangestu1906/Clean-Code)** — Java refactoring exercises across 5 code smell categories (*Bloaters*, *OOA*, *Change Preventers*, *Couplers*, *Dispensables*) with UML class diagrams.
-- **[Object-Oriented Programming](https://github.com/GusthiPangestu1906/Object-Oriented-Programming)** — Java OOP projects including *Stellar Airport System* (Java Swing GUI, Console CLI, and PostgreSQL).
+<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=gusthipangestu1906">GitSkins</a></sub>
