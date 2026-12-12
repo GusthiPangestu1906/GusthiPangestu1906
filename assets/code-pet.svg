@@ -34,7 +34,7 @@
 
   <!-- Streak Badge -->
   <rect x="742" y="20" width="90" height="24" rx="12" fill="#173828" stroke="#22c55e" stroke-opacity="0.4"/>
-  <text x="787" y="36" text-anchor="middle" fill="#4ade80" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">STREAK 1/13</text>
+  <text x="787" y="36" text-anchor="middle" fill="#4ade80" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">STREAK 7/13</text>
 
   <!-- Pet Glow -->
   <circle cx="430" cy="128" r="85" fill="url(#petGlow)"/>
@@ -86,12 +86,12 @@
   <line x1="28" y1="242" x2="832" y2="242" stroke="#1e3246" stroke-width="1"/>
 
   <!-- Bottom Left Stats -->
-  <text x="28" y="276" fill="#f8fafc" font-family="Georgia, serif" font-style="italic" font-size="24" font-weight="700">410</text>
+  <text x="28" y="276" fill="#f8fafc" font-family="Georgia, serif" font-style="italic" font-size="24" font-weight="700">413</text>
   <text x="76" y="275" fill="#94a3b8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">contributions this year · young</text>
   <text x="28" y="298" fill="#64748b" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5">29/52 active weeks to go vivid</text>
 
   <!-- Bottom Right Streak Meter -->
-  <text x="640" y="264" fill="#64748b" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.2">STREAK 1/13 WEEKS</text>
+  <text x="640" y="264" fill="#64748b" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.2">STREAK 7/13 WEEKS</text>
   <g transform="translate(640, 274)">
     <rect x="0" y="0" width="12" height="12" rx="3" fill="#f97316"/>
     <rect x="15" y="0" width="12" height="12" rx="3" fill="#1e293b"/>
