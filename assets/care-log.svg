@@ -183,12 +183,12 @@
     <rect x="400" y="48" width="12" height="12" rx="2.5" fill="#5eead4"/>
     <rect x="400" y="64" width="12" height="12" rx="2.5" fill="#17283a"/>
     <rect x="400" y="80" width="12" height="12" rx="2.5" fill="#17283a"/>
-    <rect x="400" y="96" width="12" height="12" rx="2.5" fill="#2dd4bf"/>
+    <rect x="400" y="96" width="12" height="12" rx="2.5" fill="#5eead4"/>
   </g>
   <text x="540" y="68" fill="#64748b" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.5">FED IN A ROW</text>
   <text x="540" y="90" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="700">1 days</text>
   <text x="540" y="118" fill="#64748b" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.5">BEST STREAK</text>
   <text x="540" y="140" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="700">9 days</text>
   <text x="540" y="168" fill="#64748b" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.5">MEALS THIS YEAR</text>
-  <text x="540" y="190" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="700">415</text>
+  <text x="540" y="190" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="700">416</text>
 </svg>
