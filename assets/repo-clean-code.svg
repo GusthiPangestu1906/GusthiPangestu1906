@@ -1,0 +1,10 @@
+<svg width="420" height="165" viewBox="0 0 420 165" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="420" height="165" rx="14" fill="#0c1a28" stroke="#1e3246" stroke-width="1.5"/>
+  <text x="24" y="34" fill="#60a5fa" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.8">TOY 02</text>
+  <text x="24" y="60" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="17" font-weight="700">Clean-Code</text>
+  <text x="24" y="84" fill="#94a3b8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5">Java refactoring exercises across 5 code</text>
+  <text x="24" y="102" fill="#94a3b8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5">smell categories (Bloaters, OOA, Change</text>
+  <text x="24" y="120" fill="#94a3b8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5">Preventers, Dispensables, Couplers).</text>
+  <circle cx="30" cy="144" r="4.5" fill="#f59e0b"/>
+  <text x="42" y="148" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5">Java</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg width="860" height="175" viewBox="0 0 860 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ownerBg" x1="0" y1="0" x2="860" y2="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1e30"/>
+      <stop offset="100%" stop-color="#08121c"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="860" height="175" rx="16" fill="url(#ownerBg)" stroke="#1e3246" stroke-width="1.5"/>
+
+  <!-- Stars -->
+  <circle cx="620" cy="40" r="1.2" fill="#ffffff" opacity="0.4"/>
+  <circle cx="510" cy="130" r="1" fill="#7dd3fc" opacity="0.4"/>
+  <circle cx="810" cy="140" r="1.5" fill="#fde68a" opacity="0.4"/>
+
+  <!-- Text Content -->
+  <text x="32" y="38" fill="#60a5fa" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="700" letter-spacing="2">PET OWNER</text>
+  <text x="32" y="72" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="26" font-weight="700">Gusthi Pangestu</text>
+  <text x="32" y="100" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14">Informatics Student @ PENS | Building secure web apps &amp; exploring DevSecOps.</text>
+  <text x="32" y="122" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14">Working on Object-Oriented-Programming, DevOps &amp; Clean Code.</text>
+  <text x="32" y="150" fill="#64748b" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">Indonesia  ·  Politeknik Elektronika Negeri Surabaya  ·  4 followers  ·  16 repositories</text>
+
+  <!-- Right Avatar Placeholder Ring -->
+  <circle cx="765" cy="88" r="48" fill="#13263a" stroke="#38bdf8" stroke-width="2.5"/>
+  <text x="765" y="96" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="26" font-weight="700">GP</text>
+</svg>
