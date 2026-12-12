@@ -18,7 +18,7 @@
   <text x="32" y="72" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="26" font-weight="700">Gusthi Pangestu</text>
   <text x="32" y="100" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14">Informatics Student @ PENS | Building secure web apps &amp; exploring DevSecOps.</text>
   <text x="32" y="122" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14">Working on Object-Oriented-Programming, DevOps &amp; Clean Code.</text>
-  <text x="32" y="150" fill="#64748b" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">Indonesia  ·  Politeknik Elektronika Negeri Surabaya  ·  4 followers  ·  16 repositories</text>
+  <text x="32" y="150" fill="#64748b" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">Indonesia  ·  Politeknik Elektronika Negeri Surabaya</text>
 
   <!-- Right Avatar Placeholder Ring -->
   <circle cx="765" cy="88" r="48" fill="#13263a" stroke="#38bdf8" stroke-width="2.5"/>

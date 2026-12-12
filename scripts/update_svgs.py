@@ -131,16 +131,10 @@ def fetch_avatar_base64() -> str:
     return f"data:image/png;base64,{b64}"
 
 
-def update_pet_owner(followers: int, repo_count: int) -> None:
+def update_pet_owner() -> None:
     path = os.path.join(ASSETS_DIR, "pet-owner.svg")
     with open(path, "r", encoding="utf-8") as f:
         svg = f.read()
-
-    svg = re.sub(
-        r"·  \d+ followers  ·  \d+ repositories",
-        f"·  {followers} followers  ·  {repo_count} repositories",
-        svg,
-    )
 
     try:
         avatar_uri = fetch_avatar_base64()
@@ -272,7 +266,7 @@ def main() -> None:
     current_streak, best_streak, active_weeks = compute_streaks(weeks)
 
     update_code_pet(total_contrib, active_weeks)
-    update_pet_owner(user["followers"]["totalCount"], user["repositories"]["totalCount"])
+    update_pet_owner()
     update_tech_stack(user["repositories"]["nodes"])
     update_care_log(total_contrib, current_streak, best_streak, weeks)
     print(f"Updated SVGs for @{USERNAME} at {datetime.now(timezone.utc).isoformat()}")
