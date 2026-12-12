@@ -13,15 +13,23 @@
   <img src="./assets/pet-owner.svg" alt="Pet Owner - Gusthi Pangestu" width="100%" />
 </div>
 
+---
+
 ### Coursework & Featured Repositories
 
 <p align="center">
-  <a href="https://github.com/GusthiPangestu1906/DevOps"><img src="./assets/repo-devops.svg" alt="DevOps" width="49%" /></a>
-  <a href="https://github.com/GusthiPangestu1906/Clean-Code"><img src="./assets/repo-clean-code.svg" alt="Clean-Code" width="49%" /></a>
-  <br />
-  <a href="https://github.com/GusthiPangestu1906/Object-Oriented-Programming"><img src="./assets/repo-oop.svg" alt="Object-Oriented-Programming" width="49%" /></a>
-  <a href="https://github.com/GusthiPangestu1906/Basic-Artificial-Intelligence"><img src="./assets/repo-ai.svg" alt="Basic-Artificial-Intelligence" width="49%" /></a>
+  <a href="https://github.com/GusthiPangestu1906/DevOps"><img src="./assets/repo-devops.svg" alt="DevOps" width="48%" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/GusthiPangestu1906/Clean-Code"><img src="./assets/repo-clean-code.svg" alt="Clean-Code" width="48%" /></a>
 </p>
+
+<p align="center">
+  <a href="https://github.com/GusthiPangestu1906/Object-Oriented-Programming"><img src="./assets/repo-oop.svg" alt="Object-Oriented-Programming" width="48%" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/GusthiPangestu1906/Basic-Artificial-Intelligence"><img src="./assets/repo-ai.svg" alt="Basic-Artificial-Intelligence" width="48%" /></a>
+</p>
+
+---
 
 ### Tech Stack
 
@@ -32,6 +40,8 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,python,dart,flutter,docker,kubernetes,postgres,linux,git,github" alt="Tech Icons" />
 </p>
+
+---
 
 ### Contribution Activity
 

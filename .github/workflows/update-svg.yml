@@ -1,6 +1,13 @@
 name: Update Profile SVGs
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - "scripts/**"
+      - ".github/workflows/**"
   schedule:
     # Runs daily at 00:00 WIB (17:00 UTC)
     - cron: "0 17 * * *"
