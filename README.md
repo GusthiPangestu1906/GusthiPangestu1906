@@ -15,32 +15,13 @@
 
 ### Coursework & Featured Repositories
 
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/GusthiPangestu1906/DevOps">
-        <img src="./assets/repo-devops.svg" alt="DevOps" width="100%" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/GusthiPangestu1906/Clean-Code">
-        <img src="./assets/repo-clean-code.svg" alt="Clean-Code" width="100%" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/GusthiPangestu1906/Object-Oriented-Programming">
-        <img src="./assets/repo-oop.svg" alt="Object-Oriented-Programming" width="100%" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/GusthiPangestu1906/Basic-Artificial-Intelligence">
-        <img src="./assets/repo-ai.svg" alt="Basic-Artificial-Intelligence" width="100%" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/GusthiPangestu1906/DevOps"><img src="./assets/repo-devops.svg" alt="DevOps" width="49%" /></a>
+  <a href="https://github.com/GusthiPangestu1906/Clean-Code"><img src="./assets/repo-clean-code.svg" alt="Clean-Code" width="49%" /></a>
+  <br />
+  <a href="https://github.com/GusthiPangestu1906/Object-Oriented-Programming"><img src="./assets/repo-oop.svg" alt="Object-Oriented-Programming" width="49%" /></a>
+  <a href="https://github.com/GusthiPangestu1906/Basic-Artificial-Intelligence"><img src="./assets/repo-ai.svg" alt="Basic-Artificial-Intelligence" width="49%" /></a>
+</p>
 
 ### Tech Stack
 
