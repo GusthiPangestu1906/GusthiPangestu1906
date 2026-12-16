@@ -12,16 +12,16 @@
   <rect x="210" y="97" width="560" height="12" rx="6" fill="#17283a"/>
   <rect x="210" y="97" width="123" height="12" rx="6" fill="#7355dd"/>
   <text x="830" y="108" text-anchor="end" fill="#94a3b8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5">22%</text>
-  <svg x="28" y="128" width="20" height="20" viewBox="0 0 24 24"><path fill="#00B4AB" d="M4.105 4.105S9.158 1.58 11.684.316a3.079 3.079 0 0 1 1.481-.315c.766.047 1.677.788 1.677.788L24 9.948v9.789h-4.263V24H9.789l-9-9C.303 14.5 0 13.795 0 13.105c0-.319.18-.818.316-1.105l3.789-7.895zm.679.679v11.787c.002.543.021 1.024.498 1.508L10.204 23h8.533v-4.263L4.784 4.784zm12.055-.678c-.899-.896-1.809-1.78-2.74-2.643-.302-.267-.567-.468-1.07-.462-.37.014-.87.195-.87.195L6.341 4.105l10.498.001z"/></svg>
-  <text x="58" y="143" fill="#f1f5f9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" font-weight="600">Dart</text>
+  <rect x="28" y="128" width="20" height="20" rx="5" fill="#2563eb"/>
+  <text x="38" y="142" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="9.5" font-weight="800">TS</text>
+  <text x="58" y="143" fill="#f1f5f9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" font-weight="600">TypeScript</text>
   <rect x="210" y="131" width="560" height="12" rx="6" fill="#17283a"/>
-  <rect x="210" y="131" width="78" height="12" rx="6" fill="#00B4AB"/>
+  <rect x="210" y="131" width="78" height="12" rx="6" fill="#3178c6"/>
   <text x="830" y="142" text-anchor="end" fill="#94a3b8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5">14%</text>
-  <rect x="28" y="162" width="20" height="20" rx="5" fill="#2563eb"/>
-  <text x="38" y="176" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="9.5" font-weight="800">TS</text>
-  <text x="58" y="177" fill="#f1f5f9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" font-weight="600">TypeScript</text>
+  <svg x="28" y="162" width="20" height="20" viewBox="0 0 24 24"><path fill="#00B4AB" d="M4.105 4.105S9.158 1.58 11.684.316a3.079 3.079 0 0 1 1.481-.315c.766.047 1.677.788 1.677.788L24 9.948v9.789h-4.263V24H9.789l-9-9C.303 14.5 0 13.795 0 13.105c0-.319.18-.818.316-1.105l3.789-7.895zm.679.679v11.787c.002.543.021 1.024.498 1.508L10.204 23h8.533v-4.263L4.784 4.784zm12.055-.678c-.899-.896-1.809-1.78-2.74-2.643-.302-.267-.567-.468-1.07-.462-.37.014-.87.195-.87.195L6.341 4.105l10.498.001z"/></svg>
+  <text x="58" y="177" fill="#f1f5f9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" font-weight="600">Dart</text>
   <rect x="210" y="165" width="560" height="12" rx="6" fill="#17283a"/>
-  <rect x="210" y="165" width="78" height="12" rx="6" fill="#3178c6"/>
+  <rect x="210" y="165" width="78" height="12" rx="6" fill="#00B4AB"/>
   <text x="830" y="176" text-anchor="end" fill="#94a3b8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5">14%</text>
   <svg x="28" y="196" width="20" height="20" viewBox="0 0 24 24"><path fill="#E34F26" d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></svg>
   <text x="58" y="211" fill="#f1f5f9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" font-weight="600">HTML</text>
